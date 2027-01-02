@@ -1,8 +1,8 @@
 {
  "id": "./",
- "name": "廣東麻雀",
- "short_name": "廣東麻雀",
- "description": "一個人都開到枱嘅廣東麻雀，離線都打得",
+ "name": "雀聖補習社",
+ "short_name": "雀聖補習社",
+ "description": "雀聖陪你練廣東麻雀，一個人都開到枱，離線都打得",
  "lang": "zh-HK",
  "start_url": "./",
  "scope": "./",
